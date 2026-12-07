@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Radio CAD Rendering
+title: MAE 2020 Bridge Analysis
 description: Advanced CAD Project
 technologies:
   - Autodesk Fusion
