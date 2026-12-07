@@ -28,7 +28,8 @@ For my statics class, we were asked to design a lightweight bridge to cross a na
 |Structual Configuration|Planar, pin-jointed truss|
 |Loading Conditions|Support a uniformly distributed pedestrian load = 30 kN vertical load|      
 
-
+**testing** 
+**will this show up on the webpage**
 
 
 
