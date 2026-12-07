@@ -14,17 +14,23 @@ imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tub
 
 For my statics class, we were asked to design a lightweight bridge to cross a narrow gorge. We were responsible for proposing a suitable truss configuration, material, and cross-sectional geometry that meets the the provided factor of safety.
 
-Design constraint: 
+**Design constraints:**
 
-\begin{center}
-\begin{tabular}{ |c|c|c| } 
- \hline
- cell1 & cell2 & cell3 \\ 
- cell4 & cell5 & cell6 \\ 
- cell7 & cell8 & cell9 \\ 
- \hline
-\end{tabular}
-\end{center}
+| **Parameter** | **Design Specification** |
+|---------------|--------------------------|
+|Bridge Span|12 m|
+|Truss Height|2.0-3.0 m|
+|Bridge Width|2.0 m|
+|Maximum Vertical Load|30 kN|
+|Minimum Factor of Safety|2.0|
+|Maximum allowable Vertical Deflection|25 mm|
+|Support conditions| Pin and Roller|
+|Structual Configuration|Planar, pin-jointed truss|
+|Loading Conditions|Support a uniformly distributed pedestrian load = 30 kN vertical load|      
+
+
+
+
 
 Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
 
