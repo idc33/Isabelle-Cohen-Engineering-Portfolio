@@ -1,0 +1,136 @@
+---
+layout: project
+title: Automobile Air-Conditioning System
+description: R-134a Baseline and Conversion to R-1234yf
+technologies:
+  - SolidWorks
+  - Machining
+featured: false   # change to true to always show this project on your home page
+image: /assets/images/spaceship-design.jpg
+imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
+---
+
+**Objective**
+
+An automobile air-conditioning system is to be redesigned to use R-1234yf instead of R-134a.
+The redesigned system must provide the same evaporator cooling capacity while operating at
+the same evaporator temperature. First, a complete R-134a baseline is specified. You will
+then use the supplied R-1234yf property tables to determine the operating conditions and
+performance of the replacement system.
+
+The purpose is to determine what changes when the refrigerant is changed, even though the
+required cooling service remains the same.
+
+# R-1234yf operating pressures
+#### 1. Evaporator Pressure
+
+  At an evaporator temperature of $5^\circ\text{C}$, the saturation pressure is:
+
+$$
+P_{\text{sat}}(5^\circ\text{C}) = 3.73 \text{ bar}
+$$
+
+#### 2. Condenser Pressure
+
+  At a condenser temperature of $50^\circ\text{C}$, the saturation pressure is:
+
+$$
+P_{\text{sat}}(50^\circ\text{C}) = 13.02 \text{ bar}
+$$
+
+#### 3. Compressor pressure ratio
+
+$$\frac{P_2}{P_1} = \frac{13.02}{3.73} = 3.49$$
+
+  The pressure ratio for R-134a is 3.64. Therefore, the percentage difference for R-1234yf is
+
+$$\frac{3.64-3.49}{3.64}\times 100 = -4.12%$$
+
+  Thus, R-1234yf has a 4.12% lower compressor pressure ratio than R-134a.
+
+# Four Thermodynamic States
+Below are the relevant properties for each state. 
+## 1. State 1  
+
+State 1 is a saturated vapor at an evaporator temperature of $5^\circ\text{C}$. From the R-1234yf property tables:
+
+#### Specific enthalpy:
+
+$$h_1 = 366.52 \text{ kJ/kg}$$
+
+#### Specific entropy:
+
+$$s_1 = 1.5987 \text{ kJ/(kg}\cdot\text{K)}$$
+
+#### Specific volume:
+
+$$v_1 = 0.0482 \text{ m}^3/\text{kg}$$
+
+## 2. State 3: 
+
+$$h_3 = 269.85 \text{ kJ/kg}$$
+
+## 3. State 4: 
+
+The expansion-valve is isenthalpic so  h<sub>4</sub> = h<sub>3</sub>. 
+At 3.73 bar, h<sub>f</sub> < h<sub>4</sub> < h<sub>g</sub>, so the refrigerant is a two-phase mixture (inside the saturation dome).
+
+The quality at State 4 is calculated using the saturated liquid and vapor enthalpies:
+
+$$
+h_4 = h_f + x_4(h_g-h_f)
+$$
+
+$$
+x_4 = \frac{269.85-206.51}{366.52-206.51} = 0.396
+$$
+
+## 4. State 2s 
+At the condenser pressure, s<sub>2</sub> = s<sub>1</sub>. At 13.02 bar, s<sub>f</sub> < s<sub>2s</sub> < s<sub>g</sub>, so the refrigerant is a two-phase mixture (inside the saturation dome).
+
+$$
+x_{2s} = \frac{s_{2s}-s_f}{s_g-s_f}
+$$
+
+$$
+x_{2s} = \frac{1.5987-1.2312}{1.6092-1.2312} = 0.9722
+$$
+
+$$
+h_{2s} = h_f + x_{2s}(h_g-h_f)
+$$
+
+$$
+h_{2s} = 269.85 + 0.9722(391.98-269.85)
+$$
+
+$$
+h_{2s} = 388.59 \text{ kJ/kg}
+$$
+
+$$
+0.75 = \frac{388.59-366.52}{h_2-366.52}
+$$
+
+$$
+h_2 = 395.74 \text{ kJ/kg}
+$$
+
+## 5. State 2
+Given that the compressor isentropic efficiency is $0.75$:
+
+$$
+n_c = \frac{h_{2s}-h_1}{h_2-h_1}
+$$
+
+$$
+0.75 = \frac{388.59-366.52}{h_2-366.52}
+$$
+
+Thus, the actual discharge enthalpy is:
+
+$$
+h_2 = 395.74 \text{ kJ/kg}
+$$
+
+# R-1234yf system performance
