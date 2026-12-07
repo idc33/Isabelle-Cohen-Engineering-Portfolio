@@ -1,7 +1,7 @@
 ---
 layout: project
-title: Spaceship Design
-description: Just a spaceship that I designed
+title: Automobile Air-Conditioning System
+description: R-134a Baseline and Conversion to R-1234yf
 technologies:
   - SolidWorks
   - Machining
@@ -10,10 +10,20 @@ image: /assets/images/spaceship-design.jpg
 imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
 ---
 
-> 📄 **Example page.** Replace all of it with your own project. The Latin text below is
-> filler, here to show what a finished page looks like.
+**Objective**
 
-In 2021, NASA asked me to design a spaceship...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec accumsan leo. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Aenean faucibus luctus est, sed bibendum tellus. Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
+An automobile air-conditioning system is to be redesigned to use R-1234yf instead of R-134a.
+The redesigned system must provide the same evaporator cooling capacity while operating at
+the same evaporator temperature. First, a complete R-134a baseline is specified. You will
+then use the supplied R-1234yf property tables to determine the operating conditions and
+performance of the replacement system.
 
-Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
+The purpose is to determine what changes when the refrigerant is changed, even though the
+required cooling service remains the same.
+
+**Part A: Determine the R-1234yf operating pressures**
+1. Evaporator pressure at 5 ◦C: P<sub>sat</sub>(5◦C) = 3.75 bars
+2. Condenser pressure at 50 ◦C: P<sub>sat</sub>(50◦C) = 13.02 bars
+3. Compressor pressure ratio: \frac{P<sub>2</sub>}{P<sub>1</sub>} = \frac{13.02}{3.73} = 3.49
+   The R-134a pressure ratio is 3.64, so the R-1234yf pressure ratio is \frac{3.49-3.64}{3.64}*100 = 4.12% less
 

@@ -1,16 +1,13 @@
 ---
 layout: project
-title: MAE 2020 Bridge Analysis
-description: Advanced CAD Project
+title: Bridge Design 
+description: Statics and Mechanics of Solids
 technologies:
-  - Autodesk Fusion
+  - ANSYS
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/radio-machine-cad.jpg
 imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tubes and a tuning coil mounted above the dial and speaker grilles
 ---
-
-> 📄 **Example page.** Replace all of it with your own project. The Latin text below is
-> filler, here to show what a finished page looks like.
 
 For my statics class, we were asked to design a lightweight bridge to cross a narrow gorge. We were responsible for proposing a suitable truss configuration, material, and cross-sectional geometry that meets the the provided factor of safety.
 
@@ -26,11 +23,7 @@ For my statics class, we were asked to design a lightweight bridge to cross a na
 |Maximum allowable Vertical Deflection|25 mm|
 |Support conditions| Pin and Roller|
 |Structual Configuration|Planar, pin-jointed truss|
-|Loading Conditions|Support a uniformly distributed pedestrian load = 30 kN vertical load|      
-
-**testing** 
-**will this show up on the webpage**
-
+|Loading Conditions|Support a uniformly distributed pedestrian load = 30 kN vertical load; loading transferred symmetrrical to two longitudinal trusses|  
 
 
 Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
