@@ -12,7 +12,19 @@ imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tub
 > 📄 **Example page.** Replace all of it with your own project. The Latin text below is
 > filler, here to show what a finished page looks like.
 
-For a class, we were asked to CAD a complex object. This design was...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec accumsan leo. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Aenean faucibus luctus est, sed bibendum tellus. 
+For my statics class, we were asked to design a lightweight bridge to cross a narrow gorge. We were responsible for proposing a suitable truss configuration, material, and cross-sectional geometry that meets the the provided factor of safety.
+
+Design constraint: 
+
+\begin{center}
+\begin{tabular}{ |c|c|c| } 
+ \hline
+ cell1 & cell2 & cell3 \\ 
+ cell4 & cell5 & cell6 \\ 
+ cell7 & cell8 & cell9 \\ 
+ \hline
+\end{tabular}
+\end{center}
 
 Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
 
