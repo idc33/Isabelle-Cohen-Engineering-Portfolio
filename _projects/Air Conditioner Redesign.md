@@ -2,27 +2,41 @@
 layout: project
 title: Automobile Air-Conditioning System
 description: R-134a Baseline and Conversion to R-1234yf
-technologies:
-  - SolidWorks
-  - Machining
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/spaceship-design.jpg
-imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
+image: /assets/images/air-conditioner-flowchart.png
+imagealt: flowchart of air conditioner
 ---
 
-**Objective**
+# Objective
 
-An automobile air-conditioning system is to be redesigned to use R-1234yf instead of R-134a.
+An automobile air-conditioning system must be redesigned to use R-1234yf instead of R-134a.
 The redesigned system must provide the same evaporator cooling capacity while operating at
-the same evaporator temperature. First, a complete R-134a baseline is specified. You will
-then use the supplied R-1234yf property tables to determine the operating conditions and
-performance of the replacement system.
+the same evaporator temperature. Given a complete R-134a baseline, I used the
+supplied R-1234yf property tables to determine the operating conditions and performance of the replacement system.
 
-The purpose is to determine what changes when the refrigerant is changed, even though the
-required cooling service remains the same.
+# Assumptions and Design Requirements
+| Assumptions |
+|---|
+| Steady-state operation. |
+| Negligible pressure losses in the evaporator, condenser, and connecting lines. |
+| Saturated vapor enters the compressor (zero suction superheat). |
+| Saturated liquid leaves the condenser (zero liquid subcooling). |
+| The expansion valve is isenthalpic: \(h_4 = h_3\). |
+| Compressor isentropic efficiency is 75% for both refrigerants. |
+| Changes in kinetic and potential energy are negligible. |
+
+| Design Parameter | Specified value |
+|:---|---:|
+| Evaporator cooling capacity, \(Q_e\) | 6.50 kW |
+| Evaporator saturation temperature, \(T_e\) | 5 °C |
+| Condenser saturation temperature, \(T_c\) | 50 °C |
+| Compressor inlet superheat | 0 K |
+| Condenser outlet subcooling | 0 K |
+| Compressor isentropic efficiency, \(n_c\) | 0.75 |
+| Expansion valve | Isenthalpic |
 
 # R-1234yf operating pressures
-#### 1. Evaporator Pressure
+### 1. Evaporator Pressure
 
   At an evaporator temperature of $5^\circ\text{C}$, the saturation pressure is:
 
@@ -30,7 +44,7 @@ $$
 P_{\text{sat}}(5^\circ\text{C}) = 3.73 \text{ bar}
 $$
 
-#### 2. Condenser Pressure
+### 2. Condenser Pressure
 
   At a condenser temperature of $50^\circ\text{C}$, the saturation pressure is:
 
@@ -38,7 +52,7 @@ $$
 P_{\text{sat}}(50^\circ\text{C}) = 13.02 \text{ bar}
 $$
 
-#### 3. Compressor pressure ratio
+### 3. Compressor pressure ratio
 
 $$\frac{P_2}{P_1} = \frac{13.02}{3.73} = 3.49$$
 
@@ -197,3 +211,49 @@ $$
 | Compressor pressure ratio | 3.64 | 3.49 |
 
 # Evaluating the conversion
+
+The required refrigerant mass flow rate for R-1234yf is 33.6% higher than that of R-134a:
+
+$$
+\frac{0.0672-0.05031}{0.05031}\times100=33.6\%
+$$
+
+The compressor inlet volumetric flow rate is 14.4% higher:
+
+$$
+\frac{11.66-10.19}{10.19}\times100=14.4\%
+$$
+
+If the compressor speed and volumetric efficiency remain unchanged, the required compressor displacement is:
+
+$$
+V_{d,yf}=V_{d,134a}\left(\frac{\dot V_{1,yf}}{\dot V_{1,134a}}\right)
+$$
+
+$$
+V_{d,yf}=V_{d,134a}\left(\frac{11.66}{10.19}\right)
+$$
+
+Therefore, the compressor displacement must increase by 14.4% to maintain the same cooling capacity.
+
+The compressor power for R-1234yf is 10.5% higher than that of R-134a:
+
+$$
+\frac{1.978-1.79}{1.79}\times100=10.5\%
+$$
+
+Its COP is approximately 9.5% lower:
+
+$$
+\frac{|3.286-3.63|}{3.63}\times100=9.5\%
+$$
+
+The condenser heat rejection requirement for R-1234yf is 2.27% higher than that of R-134a:
+
+$$
+\frac{8.478-8.29}{8.29}\times100=2.27\%
+$$
+
+Lastly, the operating pressures for R-1234yf at states 1 and 4 are 0.104 bar higher than those of R-134a, while the operating pressures at states 2 and 3 are 0.169 bar lower.
+
+Even though the cooling capacity and the evaporator temperature are unchanged, changing the refrigerant may require changes to the compressor and expansion valve. The new refrigerant requires a higher mass flow rate, volumetric flow rate, and compressor power, so we would use a larger, more powerful compressor. The difference in pressure drop across the expansion valve would also impact the amount of refrigerant that is must pass through. 
