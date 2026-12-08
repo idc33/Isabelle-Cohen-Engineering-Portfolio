@@ -44,10 +44,21 @@ Below is my initial truss layout with horizontal and vertical members all measur
 I used the method of joints to calculate the axial loads in each member. The distributed load of 30 kN from the pedestrians is evenly distributed, so each truss receives 15 kN. The external downward force gets transferred to the bottom joints. The outer joints A and G receive half as much of this force than the inner joints B-F.
 
 ![FBD]({{ "/assets/images/FBD.png" | relative_url }})
-*Figure 3: FBD*
+*Figure 3: FBD - forces in kN, dimensions in m*
 
 ### Method of Joints
 
 ![hand calcs 1]({{ "/assets/images/hand-calcs-1.png" | relative_url }}){: style="width: 48%; display: inline-block; vertical-align: top;"} ![Image two]({{ "/assets/images/hand-calcs-2.png" | relative_url }}){: style="width: 48%; display: inline-block; vertical-align: top;"}
 *Figure 4: Hand Calculations*
+
+![updated FBD]({{ "/assets/images/updated-FBD.png" | relative_url }})
+*Figure 4: FBD annoted for compression and tension - forces in kN, dimensions in m*
+
+# Material Selection 
+Steel is used for many bridge applications, while aluminum is sometimes used for lighter-duty pedestrian bridges. For these reasons, I selected my material based on analysis of different types of steel and aluminum. 
+
+#### Summary Table
+![materials]({{ "/assets/images/materials.png" | relative_url }})
+*Figure 5: Comparison of steel and aluminum*
+
 
