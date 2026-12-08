@@ -149,14 +149,15 @@ h_2 = 395.74 \text{ kJ/kg}
 $$
 
 ## R-1234yf Thermodynamic State Summary Table
+This table is filled in with the **relevant** state properties.
 
-| State | Description | $P$ (bar abs) | $T$ (°C) | $h$ (kJ/kg) |
-|:---:|:---|---:|---:|---:|
-| 1 | Saturated vapor, compressor inlet | 3.73 | 5 |366.52|
-| 2s | Isentropic compressor outlet | 13.02 | — | 388.59 |
-| 2 | Actual compressor outlet | 13.02 | — | 395.74 |
-| 3 | Saturated liquid, condenser outlet |13.02 | 50 | 269.85 |
-| 4 | Expansion-valve outlet | 3.73 | — | 269.85 |
+| State | Description | $P$ (bar abs) | $T$ (°C) | $h$ (kJ/kg) | $s$ (kJ/(kg⋅K)) | $v$ (m^3/kg) |
+|:---:|:---|---:|---:|---:|---:|---:|
+| 1 | Saturated vapor, compressor inlet | 3.73 | 5 |366.52| 1.5987 | 0.0482 |
+| 2s | Isentropic compressor outlet | 13.02 | — | 388.59 | 1.5987 | — |
+| 2 | Actual compressor outlet | 13.02 | — | 395.74 | — | — |
+| 3 | Saturated liquid, condenser outlet |13.02 | 50 | 269.85 | — | — |
+| 4 | Expansion-valve outlet | 3.73 | — | 269.85 | — | — |
 
 
 # R-1234yf system performance
@@ -256,4 +257,4 @@ $$
 
 Lastly, the operating pressures for R-1234yf at states 1 and 4 are 0.104 bar higher than those of R-134a, while the operating pressures at states 2 and 3 are 0.169 bar lower.
 
-Even though the cooling capacity and the evaporator temperature are unchanged, changing the refrigerant may require changes to the compressor and expansion valve. The new refrigerant requires a higher mass flow rate, volumetric flow rate, and compressor power, so we would use a larger, more powerful compressor. The difference in pressure drop across the expansion valve would also impact the amount of refrigerant that is must pass through. 
+Even though the cooling capacity and the evaporator temperature are unchanged, changing the refrigerant may require changes to the compressor and expansion valve. As shown above in calculations above, the new refrigerant requires a higher mass flow rate, volumetric flow rate, and compressor power, so we would use a larger, more powerful compressor. The difference in pressure drop across the expansion valve would also impact the amount of refrigerant that must pass through. Thus, the expansion valve may also need to be resized. Also, R-1234yf is slightly flammable, so any component that is not flame resistant should be replaced. To be certain of all of the required changes, the compatibility of the existing components should be systematically tested with R-1234yf.
