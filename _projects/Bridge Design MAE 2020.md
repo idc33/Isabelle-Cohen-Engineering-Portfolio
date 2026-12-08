@@ -8,10 +8,14 @@ featured: false   # change to true to always show this project on your home page
 image: /assets/images/radio-machine-cad.jpg
 imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tubes and a tuning coil mounted above the dial and speaker grilles
 ---
+# Objective and Design Constraints
 
-For my statics class, we were asked to design a lightweight bridge to cross a narrow gorge. We were responsible for proposing a suitable truss configuration, material, and cross-sectional geometry that meets the the provided factor of safety.
-
-**Design constraints:**
+For my statics class, we were asked to design a lightweight bridge to cross a narrow gorge in Ithaca. We were responsible for: 
+1. Proposing a suitable truss configuration.
+2. Selecting appropriate material, cross-sectional geometry and dimensions of each
+member.
+3. Verifying that the structure meets the required factor of safety.
+4. Minimizing the total weight of the structure while satisfying all design requirements
 
 | **Parameter** | **Design Specification** |
 |---------------|--------------------------|
@@ -24,6 +28,17 @@ For my statics class, we were asked to design a lightweight bridge to cross a na
 |Support conditions| Pin and Roller|
 |Structual Configuration|Planar, pin-jointed truss|
 |Loading Conditions|Support a uniformly distributed pedestrian load = 30 kN vertical load; loading transferred symmetrical to two longitudinal trusses|  
+
+# Research and Brainstorming 
+I began by researching existing truss designs and their applications. Four common designs are the Pratt Truss, the Howe Truss, the Warren Truss, and K-Truss. The placement of horizontal, vertical, and diagonal members control how compression and tension are distributed. Pratt Trusses are popular for pedestrian bridges, and I have seen some around Ithaca, so I decided to pursue this design.
+
+Below is my intital truss layout with horizontal and vertical members all measuring 2 m. 
+/assets/images/original-truss-design.png
+
+
+
+The visual difference between the styles is the arrangement of the various vertical, horizontal, and diagonal members. The top and bottom chords control how the compression and tension are distributed. 
+
 
 
 Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
