@@ -3,7 +3,7 @@ layout: project
 title: Automobile Air Conditioning System
 description: R-134a Baseline and Conversion to R-1234yf
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/air-cond-flowchart.png
+image: /assets/images/air-conditioner-flowchart.png
 imagealt: flowchart of air conditioner
 ---
 
