@@ -50,6 +50,7 @@ $$\frac{3.64-3.49}{3.64}\times 100 = -4.12%$$
 
 # Four Thermodynamic States
 Below are the relevant properties for each state. 
+
 ## 1. State 1  
 
 State 1 is a saturated vapor at an evaporator temperature of $5^\circ\text{C}$. From the R-1234yf property tables:
@@ -133,4 +134,66 @@ $$
 h_2 = 395.74 \text{ kJ/kg}
 $$
 
+## R-1234yf Thermodynamic State Summary Table
+
+| State | Description | $P$ (bar abs) | $T$ (°C) | $h$ (kJ/kg) |
+|:---:|:---|---:|---:|---:|
+| 1 | Saturated vapor, compressor inlet | 3.73 | 5 |366.52|
+| 2s | Isentropic compressor outlet | 13.02 | — | 388.59 |
+| 2 | Actual compressor outlet | 13.02 | — | 395.74 |
+| 3 | Saturated liquid, condenser outlet |13.02 | 50 | 269.85 |
+| 4 | Expansion-valve outlet | 3.73 | — | 269.85 |
+
+
 # R-1234yf system performance
+### 1. Refrigeration effect
+$$
+q_e = h_1 - h_4 = 96.67 \text{ kJ/kg}
+$$
+
+### 2. Required Refrigerant Mass Flow Rate
+Given the cooling capacity of $\dot{Q}_e = 6.50 \text{ kW}$:
+
+$$
+\dot{m} = \frac{\dot{Q}_e}{q_e} = \frac{6.50}{96.67} = 0.0672 \text{ kJ/kg}
+$$
+
+### 3. Compressor Power
+$$
+\dot{W}_c = \dot{m}(h_2-h_1) = (0.0672 \text{ kJ/kg})(395.74-366.52) = 1.978 \text{ kW}
+$$
+
+### 4. Cooling Coefficient of Performance (COP)
+
+$$
+COP_R = \frac{\dot{Q}_e}{\dot{W}_c} = \frac{6.50 \text{ kW}}{1.978 \text{ kW}} = 3.286
+$$
+
+### 5. Condenser Heat-Rejection Rate
+
+$$
+\dot{Q}_c = \dot{Q}_e + \dot{W}_c = 6.50 \text{ kW} + 1.978 \text{ kW}
+$$
+
+### 6. Compressor Inlet Volumetric Flow Rate
+
+$$
+\dot{V}_1 = \dot{m}v_1 = (0.0672)(0.0483) = 0.00325 \text{ m}^3/\text{s} = 11.69 \text{ m}^3/\text{h}
+$$
+
+## Refrigerant Baseline Comparison
+
+| Quantity | R-134a Result | R-1234yf Result |
+|:---|---:|---:|
+| Evaporator pressure (bar absolute) | 3.626 | 3.73 |
+| Condenser pressure (bar absolute) | 13.189 | 13.02 |
+| Refrigeration effect (kJ/kg) | 129.20 | 96.67 |
+| Refrigerant mass flow rate (kg/s) | 0.05031 | 0.0672 |
+| Compressor discharge enthalpy (kJ/kg) | 286.22 | 395.74 |
+| Compressor power (kW) | 1.79 | 1.978 |
+| Cooling COP | 3.63 | 3.286 |
+| Condenser heat rejection (kW) | 8.29 | 8.478 |
+| Compressor inlet volume flow (m³/h) | 10.19 | 11.66 |
+| Compressor pressure ratio | 3.64 | 3.49 |
+
+# Evaluating the conversion
