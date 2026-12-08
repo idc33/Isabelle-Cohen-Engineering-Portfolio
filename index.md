@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I’m a second-year Cornell student studying Mechanical Engineering  with an expected minor in Electrical Engineering. I love working on hardware and prototyping my ideas to fruition. In my free time, you can find me in the mountains. 
