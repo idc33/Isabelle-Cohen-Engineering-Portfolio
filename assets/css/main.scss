@@ -6,8 +6,3 @@
 $color_scheme: '{{ site.color_scheme }}';
 
 @import "custom";
-
-img {
-  max-width: 100%;
-  height: auto;
-}
