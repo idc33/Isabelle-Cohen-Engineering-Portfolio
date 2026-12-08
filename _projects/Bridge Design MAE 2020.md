@@ -23,7 +23,7 @@ For my statics class, we were asked to design a lightweight bridge to cross a na
 |Maximum allowable Vertical Deflection|25 mm|
 |Support conditions| Pin and Roller|
 |Structual Configuration|Planar, pin-jointed truss|
-|Loading Conditions|Support a uniformly distributed pedestrian load = 30 kN vertical load; loading transferred symmetrrical to two longitudinal trusses|  
+|Loading Conditions|Support a uniformly distributed pedestrian load = 30 kN vertical load; loading transferred symmetrical to two longitudinal trusses|  
 
 
 Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.

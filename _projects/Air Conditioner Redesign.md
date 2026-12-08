@@ -178,7 +178,7 @@ $$
 ### 6. Compressor Inlet Volumetric Flow Rate
 
 $$
-\dot{V}_1 = \dot{m}v_1 = (0.0672)(0.0483) = 0.00325 \text{ m}^3/\text{s} = 11.69 \text{ m}^3/\text{h}
+\dot{V}_1 = \dot{m}v_1 = (0.0672)(0.0482) = 0.00324 \text{ m}^3/\text{s} = 11.69 \text{ m}^3/\text{h}
 $$
 
 ## Refrigerant Baseline Comparison
