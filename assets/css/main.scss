@@ -1,15 +1,13 @@
 ---
 # this ensures Jekyll reads the file to be transformed into CSS later
 # only Main files contain this front matter, not partials.
---- 
+---
 
 $color_scheme: '{{ site.color_scheme }}';
+
+@import "custom";
 
 img {
   max-width: 100%;
   height: auto;
-  object-fit: contain;
 }
-
-@import "custom";
-
