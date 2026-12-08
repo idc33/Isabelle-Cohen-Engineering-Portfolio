@@ -68,15 +68,15 @@ Below are the relevant properties for each state.
 
 State 1 is a saturated vapor at an evaporator temperature of $5^\circ\text{C}$. From the R-1234yf property tables:
 
-#### Specific enthalpy:
+**Specific enthalpy:**
 
 $$h_1 = 366.52 \text{ kJ/kg}$$
 
-#### Specific entropy:
+**Specific entropy:**
 
 $$s_1 = 1.5987 \text{ kJ/(kg}\cdot\text{K)}$$
 
-#### Specific volume:
+**Specific volume:**
 
 $$v_1 = 0.0482 \text{ m}^3/\text{kg}$$
 
