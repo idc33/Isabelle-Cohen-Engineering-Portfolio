@@ -15,6 +15,7 @@ the same evaporator temperature. Given a complete R-134a baseline, I used the
 supplied R-1234yf property tables to determine the operating conditions and performance of the replacement system.
 
 # Assumptions and Design Requirements
+
 - Steady-state operation.
 - Negligible pressure losses in the evaporator, condenser, and connecting lines.
 - Saturated vapor enters the compressor (zero suction superheat).
