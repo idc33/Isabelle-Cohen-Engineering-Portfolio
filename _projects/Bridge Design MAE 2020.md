@@ -32,7 +32,10 @@ member.
 # Research and Brainstorming 
 I began by researching existing truss designs and their applications. Four common designs are the Pratt Truss, the Howe Truss, the Warren Truss, and K-Truss. The placement of horizontal, vertical, and diagonal members control how compression and tension are distributed. Pratt Trusses are popular for pedestrian bridges, and I have seen some around Ithaca, so I decided to pursue this design.
 
-Below is my intital truss layout with horizontal and vertical members all measuring 2 m. 
+![Pratt Truss](/assets/images/black-diamond-bridge.png)
+*Figure 1: Pratt Truss Bridge across Ithaca's inlet (https://www.erdmananthony.com/project/black-diamond-trail-bridge/)
+
+Below is my initial truss layout with horizontal and vertical members all measuring 2 m, meaning that the diagonals are sloped at 45 degrees. 
 /assets/images/original-truss-design.png
 
 
