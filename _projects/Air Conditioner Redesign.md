@@ -256,4 +256,16 @@ $$
 
 Lastly, the operating pressures for R-1234yf at states 1 and 4 are 0.104 bar higher than those of R-134a, while the operating pressures at states 2 and 3 are 0.169 bar lower.
 
+| Parameter | Percent change (R-1234yf relative to R-134a) |
+|:---|---:|
+| Refrigerant mass flow rate | +33.6% |
+| Compressor inlet volumetric flow rate | +14.4% |
+| Required compressor displacement | +14.4% |
+| Compressor power | +10.5% |
+| Coefficient of performance (COP) | -9.5% |
+| Condenser heat rejection | +2.27% |
+| Evaporator pressure (States 1 and 4) | +2.87% |
+| Condenser pressure (States 2 and 3) | -1.28% |
+| Cooling capacity | 0% |
+
 Even though the cooling capacity and the evaporator temperature are unchanged, changing the refrigerant may require changes to the compressor and expansion valve. As shown above in calculations above, the new refrigerant requires a higher mass flow rate, volumetric flow rate, and compressor power, so we would use a larger, more powerful compressor. The difference in pressure drop across the expansion valve would also impact the amount of refrigerant that must pass through. Thus, the expansion valve may also need to be resized. Also, R-1234yf is slightly flammable, so any component that is not flame resistant should be replaced. To be certain of all of the required changes, the compatibility of the existing components should be systematically tested with R-1234yf.
