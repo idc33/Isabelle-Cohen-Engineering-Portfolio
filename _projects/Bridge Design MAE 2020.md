@@ -40,7 +40,14 @@ Below is my initial truss layout with horizontal and vertical members all measur
 ![Initial truss layout]({{ "/assets/images/original-truss-design.png" | relative_url }})
 *Figure 2: Initial truss layout sketched in Autodesk Fusion 360*
 
+# Axial Load Calculations 
+I used the method of joints to calculate the axial loads in each member. The distributed load of 30 kN from the pedestrians is evenly distributed, so each truss receives 15 kN. The external downward force gets transferred to the bottom joints. The outer joints A and G receive half as much of this force than the inner joints B-F.
 
-![Shaded rendering of earlier version]({{ "/assets/images/radio-machine.jpg" | relative_url }}){: .inline-image-r style="width: 200px"}
+![FBD]({{ "/assets/images/FBD.png" | relative_url }})
+*Figure 3: FBD*
 
-![Photo of old radio]({{ "/assets/images/old-radio.jpg" | relative_url }}){: .inline-image-l}
+### Method of Joints
+
+![hand calcs 1]({{ "/assets/images/hand-calcs-1.png" | relative_url }}){: style="width: 48%; display: inline-block; vertical-align: top;"} ![Image two]({{ "/assets/images/hand-calcs-2.png" | relative_url }}){: style="width: 48%; display: inline-block; vertical-align: top;"}
+*Figure 4: Hand Calculations*
+
