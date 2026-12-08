@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Automobile Air-Conditioning System
+title: Automobile Air Conditioning System
 description: R-134a Baseline and Conversion to R-1234yf
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/air-conditioner-flowchart.png
@@ -21,7 +21,7 @@ supplied R-1234yf property tables to determine the operating conditions and perf
 | Negligible pressure losses in the evaporator, condenser, and connecting lines. |
 | Saturated vapor enters the compressor (zero suction superheat). |
 | Saturated liquid leaves the condenser (zero liquid subcooling). |
-| The expansion valve is isenthalpic: \(h_4 = h_3\). |
+| The expansion valve is isenthalpic: $h_4 = h_3$. |
 | Compressor isentropic efficiency is 75% for both refrigerants. |
 | Changes in kinetic and potential energy are negligible. |
 
