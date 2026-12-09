@@ -167,7 +167,7 @@ $$\text{FOS} = \frac{19.9 \text{ kN}}{8.84 \text{ kN}} = 2.25$$
 And based on my spreadsheet, the deflection is only 5.48 mm!
 
 # Summary of New Design 
-Description: Pratt truss made of ASTM-A992 steel with hollow square cross sections
+Recommendation: Pratt truss made of ASTM-A992 steel with hollow square cross sections
 ![final-design]({{ "/assets/images/final-design.png" | relative_url }})
 *Figure 7: Updated bridge design*
 
