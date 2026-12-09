@@ -2,11 +2,9 @@
 layout: project
 title: Bridge Design 
 description: Statics and Mechanics of Solids
-technologies:
-  - ANSYS
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/radio-machine-cad.jpg
-imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tubes and a tuning coil mounted above the dial and speaker grilles
+image: /assets/images/gorge-bridge.jpeg
+imagealt: truss
 ---
 # Objective and Design Constraints
 
@@ -81,10 +79,10 @@ $$
 A_{\min} = \frac{2\,(10{,}000\ \text{N})}{\sigma_y}
 $$
 
-On average, steel does not require as large of an area. If I am optimizing for material usage, I should select one of the steels. However, it is important to note that steel is much heavier than aluminum. Upon further research on bridge materials, ASTM-A992 is a popular choice due to its strength and streamlined fabrication [1,2]. Thus, based on tension, my design requires a minimum cross sectional area of 58.02 mm^2.
+On average, steel does not require as large of an area. If I am optimizing for material usage, I should select one of the steels. Upon further research on bridge materials, ASTM-A992 is a popular choice due to its strength and streamlined fabrication [1,2]. Based on tension, my design requires a minimum cross sectional area of 58.02 mm<sup>2</sup> when using the ASTM-A992 steel.
 
-1. https://americansteelandaluminum.com/resources/materials/a709-bridge-steel/		
-2. https://www.aisc.org/media/b2rltgbl/b901_sbdh_chapter1.pdf			
+1. [American Steel & Aluminum: A709 Bridge Steel](https://americansteelandaluminum.com/resources/materials/a709-bridge-steel/){: style="text-decoration: underline;"}
+2. [AISC Steel Bridge Design Handbook, Chapter 1](https://www.aisc.org/media/b2rltgbl/b901_sbdh_chapter1.pdf){: style="text-decoration: underline;"}
 
 From observation, many truss bridges have rectangular cross sections. If I use a solid square cross section, each side would be:
 
@@ -120,4 +118,65 @@ By applying the virtual load of 1 kN at point D (and removing all external force
 ![original deflection]({{ "/assets/images/original-deflection.png" | relative_url }})
 *Figure 6: Unit-load method to compute preliminary truss deflection*
 
-A cross sectional area of 58.02 mm^2 for all members results in a deflection of 53.278 mm, over twice the allowable deflection. 
+A cross sectional area of 58.02 mm<sup>2</sup> for all members results in a deflection of 53.278 mm, over twice the allowable deflection. 
+
+After playing around with increasing the cross sectional area, I found that I need a minimum area of 125 mm<sup>2</sup>. 
+
+# Buckling 
+It is also necessary to check for buckling for the members in compression. First, I calculated the critical load P_cr for the members with the longest length AH (and LG) because a lower P_cr results in a lower FOS. AH has a two pinned ends, so L_eq = L. 
+
+The moment of inertia is:
+
+$$I = \frac{1}{12}bh^3 = \frac{1}{12}b^4 = \frac{1}{12}\left(\sqrt{58.02}\right)^4$$
+
+$$P_{cr} = \frac{\pi^2 (7.72 \times 10^{10})\, I\, (0.001)^4}{\left(2\sqrt{2}\right)^2}$$
+
+$$P_{cr} = 26.7 \text{ N}$$
+
+This force gives a factor of safety that is much too small.
+
+Given that the axial force on AH is 8.84 kN and the required factor of safety is 2:
+
+$$P_{cr,\text{required}} = 2(8.84) = 17.68 \text{ kN}$$
+
+Solving for the required moment of inertia:
+
+$$17.68 \times 10^3 = \frac{\pi^2 (7.72 \times 10^{10})\, I}{\left(2\sqrt{2}\right)^2}$$
+
+$$I = 185{,}633 \text{ mm}^4$$
+
+From this moment of inertia, the side length would be 38.633 mm, and $A_{min} = 1{,}490 \text{ mm}^2$. This area far exceeds what the members in tension need. To save material, I experimented with changing the cross-section.
+
+![new-cross-section]({{ "/assets/images/new-cross-section.png" | relative_url }})
+*Figure 7: Updated cross-section: hollow square tube*
+
+$$I = \frac{s_{out}^4 - s_{in}^4}{12} = \frac{50^4 - 44^4}{12}$$
+
+$$I = 208{,}492 \text{ mm}^4$$
+
+$$A = 50^2 - 44^2 = 564 \text{ mm}^2$$
+
+By changing the cross-section, I increased the moment of inertia and decreased the required area.
+
+$$P_{cr} = \frac{\pi^2 (7.72 \times 10^{10})(208{,}492 \times 10^{-12})}{\left(2\sqrt{2}\right)^2} = 19.9 \text{ kN}$$
+
+This new design satisfies the factor of safety requirement:
+
+$$\text{FOS} = \frac{19.9 \text{ kN}}{8.84 \text{ kN}} = 2.25$$
+
+And based on my spreadsheet, the deflection is only 5.48 mm!
+
+# Summary of New Design 
+Description: Pratt truss made of ASTM-A992 steel with hollow square cross sections
+![new-deflection]({{ "/assets/images/new-deflection.png" | relative_url }})
+*Figure 7: Updated bridge design*
+
+Total weight: 208.3 kg 
+
+# Next Steps
+1. Factor in the weight of the members themselves by adding half of it each of its joints and redoing the method of joints.
+2. Continue to optimize the cross section.
+4. Consider effects due to temperature change. 
+5. Design the walkway part of the bridge.
+6. Use FEA software to confirm calculations and visualize stress. 
+7. Consider manufacturability and cost. 
