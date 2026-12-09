@@ -168,10 +168,10 @@ And based on my spreadsheet, the deflection is only 5.48 mm!
 
 # Summary of New Design 
 Description: Pratt truss made of ASTM-A992 steel with hollow square cross sections
-![new-deflection]({{ "/assets/images/new-deflection.png" | relative_url }})
+![final-design]({{ "/assets/images/final-design.png" | relative_url }})
 *Figure 7: Updated bridge design*
 
-Total weight: 208.3 kg 
+**Total Mass: 208.3 kg**
 
 # Next Steps
 1. Factor in the weight of the members themselves by adding half of it each of its joints and redoing the method of joints.
