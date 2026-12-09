@@ -3,7 +3,7 @@ layout: project
 title: Bridge Design 
 description: Statics and Mechanics of Solids
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/gorge-bridge.jpeg
+image: /assets/images/gorge-bridge.jpg
 imagealt: truss
 ---
 # Objective and Design Constraints
